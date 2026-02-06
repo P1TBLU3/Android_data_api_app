@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:srcCompat="@drawable/search"
+        />
+
+    <EditText
+        android:id="@+id/search"
+        android:layout_width="294dp"
+        android:layout_height="44dp"
+        android:layout_marginEnd="56dp"
+        android:hint="Search"
+        android:layout_toRightOf="@id/imageView"
+        />
+
+    <ListView
+        android:id="@+id/OptionListView"
+        android:layout_width="343dp"
+        android:layout_height="559dp"
+        android:divider="#00BBC3"
+        android:dividerHeight="5dp"
+        android:layout_below="@+id/search"
+        tools:layout_editor_absoluteX="33dp"
+        tools:layout_editor_absoluteY="85dp"
+        android:layout_marginLeft="30dp"
+        android:listSelector="#00BBC3"/>
+
+
+
+    <ImageButton
+        android:id="@+id/history"
+        android:layout_width="79dp"
+        android:layout_height="84dp"
+        android:background="@drawable/circle"
+        android:src="@drawable/filter"
+        android:layout_below="@+id/OptionListView"
+        android:layout_marginLeft="300dp"
+
+        />
+
+</RelativeLayout>

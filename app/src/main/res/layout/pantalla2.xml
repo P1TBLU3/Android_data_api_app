@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageButton
+        android:id="@+id/lupa"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:srcCompat="@drawable/search"
+        tools:layout_editor_absoluteX="8dp"
+        tools:layout_editor_absoluteY="26dp"
+        android:onClick="sendIngredient"/>
+
+    <EditText
+        android:id="@+id/search"
+        android:layout_width="393dp"
+        android:layout_height="60dp"
+        android:layout_toRightOf="@id/lupa"
+        android:hint="Search"
+        tools:layout_editor_absoluteX="58dp"
+        tools:layout_editor_absoluteY="16dp" />
+
+    <ImageButton
+        android:id="@+id/fav"
+        android:layout_width="79dp"
+        android:layout_height="84dp"
+        android:background="@drawable/circle"
+        android:src="@drawable/fav"
+        android:layout_below="@+id/search"
+        android:layout_marginTop="20dp"
+        tools:layout_editor_absoluteX="30dp"
+        tools:layout_editor_absoluteY="143dp"
+        android:layout_marginLeft="30dp"
+        android:onClick="onFavButtonClick"
+        />
+
+
+    <TextView
+        android:id="@+id/favourites"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Favourites"
+        android:textColor="#000000"
+        android:textSize="30sp"
+        android:layout_below="@+id/search"
+        android:layout_toRightOf="@+id/fav"
+        android:layout_marginTop="40dp"
+        android:layout_marginLeft="20dp"
+        />
+
+    <ImageButton
+        android:id="@+id/maps"
+        android:layout_width="79dp"
+        android:layout_height="84dp"
+        android:background="@drawable/circle"
+        android:src="@drawable/map"
+        android:layout_below="@+id/fav"
+        android:layout_marginTop="40dp"
+        android:layout_marginLeft="30dp"
+        tools:layout_editor_absoluteX="27dp"
+        tools:layout_editor_absoluteY="258dp"
+        android:onClick="onMapButtonClick"/>
+
+    <TextView
+        android:id="@+id/maps_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Maps"
+        android:textColor="#000000"
+        android:textSize="30sp"
+        android:layout_below="@+id/fav"
+        android:layout_toRightOf="@+id/maps"
+        android:layout_marginTop="60dp"
+        android:layout_marginLeft="20dp"
+        />
+
+    <ImageButton
+        android:id="@+id/history"
+        android:layout_width="79dp"
+        android:layout_height="84dp"
+        android:background="@drawable/circle"
+        android:src="@drawable/time"
+        android:layout_below="@+id/maps"
+        android:layout_marginTop="40dp"
+        android:layout_marginLeft="30dp"
+        tools:layout_editor_absoluteX="27dp"
+        tools:layout_editor_absoluteY="370dp"
+        android:onClick="onHistButtonClick"/>
+
+    <TextView
+        android:id="@+id/history_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="History"
+        android:textColor="#000000"
+        android:textSize="30sp"
+        android:layout_below="@+id/maps"
+        android:layout_toRightOf="@+id/history"
+        android:layout_marginTop="60dp"
+        android:layout_marginLeft="20dp"
+        />
+
+    <ImageButton
+        android:id="@+id/Recipes"
+        android:layout_width="79dp"
+        android:layout_height="84dp"
+        android:background="@drawable/circle"
+        android:src="@drawable/recipes"
+        android:layout_below="@+id/history"
+        android:layout_marginTop="40dp"
+        tools:layout_editor_absoluteX="27dp"
+        tools:layout_editor_absoluteY="481dp"
+        android:layout_marginLeft="30dp"
+        android:onClick="onRecipeButtonClick"
+
+        />
+
+    <TextView
+        android:id="@+id/recipes_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Recipes"
+        android:textColor="#000000"
+        android:textSize="30sp"
+        android:layout_below="@+id/history"
+        android:layout_toRightOf="@+id/Recipes"
+        android:layout_marginTop="60dp"
+        android:layout_marginLeft="20dp"/>
+
+
+
+
+</RelativeLayout>
